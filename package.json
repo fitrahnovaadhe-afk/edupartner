@@ -1,0 +1,10 @@
+{
+  "name": "edupartner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "EduPartner - Teman Setia Sebelum Deadline",
+  "scripts": {
+    "start": "npx serve .",
+    "deploy": "npx vercel --prod"
+  }
+}
